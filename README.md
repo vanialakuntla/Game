@@ -1,1 +1,1 @@
-# mini-projects
+# rock,paper, scissor
